@@ -181,6 +181,23 @@ p {
   color: #000;
   background-color: #ccc;
 }
+
+footer {
+  text-align: center;
+  background-color: #000;
+  padding: 16px 0px;
+  color: white;
+  display: block;
+}
+
+.link-footer {
+  color: inherit;
+}
+
+.link-footer:hover {
+  color: green;
+}
+
 @media (max-width: 990px) {
   .grid-project-parent {
     grid-template-columns: repeat(2, 1fr);
