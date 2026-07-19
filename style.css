@@ -49,6 +49,7 @@ header {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: inline-block;
 }
 .BR {
   font-weight: bolder;
@@ -126,6 +127,7 @@ h2 {
   width: 100%;
   height: 250px;
   object-fit: cover;
+  display: inline-block;
 }
 
 h3 {
@@ -209,11 +211,16 @@ footer {
     height: 280px;
   }
 
-  .logo-text {
-    display: none;
-  }
-
+  .logo-text,
   .menu-header {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
   }
 }
